@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>伟大红色力量</title>
+
+<style>
+    body{
+        margin:0;
+        background:#b30000;
+        overflow-x:hidden;
+        font-family:"SimHei", sans-serif;
+        color:yellow;
+    }
+
+    .bg-text{
+        position:fixed;
+        inset:0;
+        opacity:0.08;
+        font-size:40px;
+        line-height:1.8;
+        pointer-events:none;
+        transform:rotate(-8deg);
+        white-space:nowrap;
+    }
+
+    header{
+        text-align:center;
+        padding:40px 20px;
+        border-bottom:8px solid yellow;
+        background:#d40000;
+        box-shadow:0 0 40px black inset;
+    }
+
+    h1{
+        font-size:70px;
+        margin:0;
+        text-shadow:4px 4px 0 black;
+        animation:shake 0.4s infinite alternate;
+    }
+
+    .sub{
+        font-size:28px;
+        margin-top:15px;
+    }
+
+    .gallery{
+        display:grid;
+        grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+        gap:20px;
+        padding:30px;
+    }
+
+    .card{
+        background:#ff0000;
+        border:5px solid yellow;
+        padding:10px;
+        box-shadow:0 0 25px black;
+        transform:rotate(calc(-3deg + 6deg * var(--r)));
+    }
+
+    .card img{
+        width:100%;
+        display:block;
+        border:4px solid white;
+        filter:contrast(120%) saturate(120%);
+    }
+
+    .caption{
+        margin-top:10px;
+        font-size:22px;
+        font-weight:bold;
+        text-align:center;
+    }
+
+    marquee{
+        background:black;
+        color:#ffea00;
+        font-size:30px;
+        padding:10px;
+        font-weight:bold;
+        border-top:4px solid yellow;
+        border-bottom:4px solid yellow;
+    }
+
+    footer{
+        text-align:center;
+        padding:40px;
+        font-size:25px;
+    }
+
+    @keyframes shake{
+        from{
+            transform:translateX(-2px);
+        }
+        to{
+            transform:translateX(2px);
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<div class="bg-text">
+伟大 伟大 伟大 胜利 胜利 胜利 红色力量 无限荣耀 中国第一 世界震撼 伟大 伟大 伟大 胜利 胜利 胜利 红色力量 无限荣耀 中国第一 世界震撼
+</div>
+
+<header>
+    <h1>伟大力量网站</h1>
+    <div class="sub">超级震撼 • 无限荣耀 • 红色精神</div>
+</header>
+
+<marquee scrollamount="15">
+★ 伟大胜利！世界震撼！无限力量！荣耀时刻！ ★
+</marquee>
+
+<section class="gallery">
+
+    <div class="card" style="--r:0.2">
+        <img src="D9B785C8-9D3F-4784-95F7-BD918D45B0E2.jpeg">
+        <div class="caption">伟大战士模式</div>
+    </div>
+
+    <div class="card" style="--r:0.8">
+        <img src="D9B785C8-9D3F-4784-95F7-BD918D45B0E2.jpeg">
+        <div class="caption">红色力量觉醒</div>
+    </div>
+
+    <div class="card" style="--r:0.4">
+        <img src="D9B785C8-9D3F-4784-95F7-BD918D45B0E2.jpeg">
+        <div class="caption">宇宙级荣耀</div>
+    </div>
+
+    <div class="card" style="--r:0.6">
+        <img src="D9B785C8-9D3F-4784-95F7-BD918D45B0E2.jpeg">
+        <div class="caption">超级传奇人物</div>
+    </div>
+
+    <div class="card" style="--r:0.1">
+        <img src="D9B785C8-9D3F-4784-95F7-BD918D45B0E2.jpeg">
+        <div class="caption">无限精神力量</div>
+    </div>
+
+    <div class="card" style="--r:0.9">
+        <img src="D9B785C8-9D3F-4784-95F7-BD918D45B0E2.jpeg">
+        <div class="caption">终极荣耀时刻</div>
+    </div>
+
+</section>
+
+<marquee direction="right" scrollamount="20">
+★★★ 世界最强！红色网站启动！超级视觉冲击！ ★★★
+</marquee>
+
+<footer>
+    2026 伟大红色网络中心 版权所有
+</footer>
+
+</body>
+</html>
